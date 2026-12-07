@@ -44,7 +44,14 @@ Every command runs from `utils/`, and `make` on its own prints the main ones.
 | `utils/builder/builder.py` | Builds and pushes the images, runs Pulumi, loads CTFd and fills in each address. Its tests are in `utils/builder/tests/`. | [3. The challenges](../deploy/challenges.md) |
 | `utils/challenges/main.go` | The Pulumi program for every web and pwn challenge. | [5 · The challenges](../concepts/challenges.md) |
 | `utils/ctfd/main.go` | The Pulumi program for CTFd, MariaDB and Redis. | [4 · The scoreboard](../concepts/scoreboard.md) |
-| `utils/ctfd/image/Dockerfile` | The CTFd image: the official one plus the Discord plugin. | [4 · The scoreboard](../concepts/scoreboard.md) |
+| `utils/ctfd/image/Dockerfile` | The CTFd image: the official one plus the Discord plugin and the Whitehat Society theme (front-end styling, hero front page, favicon). | [4 · The scoreboard](../concepts/scoreboard.md) |
+| `utils/ctfd/image/whs_theme/__init__.py` | The theme plugin. It registers the theme's assets with CTFd. | [4 · The scoreboard](../concepts/scoreboard.md) |
+| `utils/ctfd/image/whs_theme/assets/whs.css` | The theme's stylesheet. | [4 · The scoreboard](../concepts/scoreboard.md) |
+| `utils/ctfd/image/whs_theme/assets/whs.js` | The theme's script. | [4 · The scoreboard](../concepts/scoreboard.md) |
+| `utils/ctfd/image/whs_theme/assets/hat.svg`, `utils/ctfd/image/whs_theme/assets/glitch.svg`, `utils/ctfd/image/whs_theme/assets/field.svg` | The theme's vector graphics. | [4 · The scoreboard](../concepts/scoreboard.md) |
+| `utils/ctfd/image/whs_theme/assets/favicon.ico` | The theme's favicon. | [4 · The scoreboard](../concepts/scoreboard.md) |
+| `utils/ctfd/image/whs_theme/assets/fonts/IBMPlexMono-400-latin-ext.woff2`, `utils/ctfd/image/whs_theme/assets/fonts/IBMPlexMono-400-latin.woff2`, `utils/ctfd/image/whs_theme/assets/fonts/IBMPlexMono-400-symbols2.woff2`, `utils/ctfd/image/whs_theme/assets/fonts/IBMPlexMono-500-latin-ext.woff2`, `utils/ctfd/image/whs_theme/assets/fonts/IBMPlexMono-500-latin.woff2`, `utils/ctfd/image/whs_theme/assets/fonts/IBMPlexMono-600-latin-ext.woff2`, `utils/ctfd/image/whs_theme/assets/fonts/IBMPlexMono-600-latin.woff2`, `utils/ctfd/image/whs_theme/assets/fonts/PixelifySans-latin-ext.woff2`, `utils/ctfd/image/whs_theme/assets/fonts/PixelifySans-latin.woff2` | The theme's web fonts, IBM Plex Mono and Pixelify Sans. | [4 · The scoreboard](../concepts/scoreboard.md) |
+| `utils/ctfd/image/whs_theme/assets/fonts/OFL.txt` | The licence of those fonts. | [4 · The scoreboard](../concepts/scoreboard.md) |
 | `utils/ctfd/backup-cronjob.yaml`, `utils/ctfd/healthcheck-cronjob.yaml` | The two scheduled jobs. | [6 · Alarms and backups](../concepts/safety.md) |
 | `utils/eks/terraform.tfvars.json` | The event's settings, the one file you edit. | [Your settings](../code/make-it-yours.md) |
 | `utils/eks/variables.tf` | The settings Terraform accepts, with their defaults. | [Your settings](../code/make-it-yours.md) |
